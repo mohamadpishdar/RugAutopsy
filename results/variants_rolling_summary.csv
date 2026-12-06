@@ -1,0 +1,19 @@
+Feature set,Model,AUC mean,AUC sd,folds
+C day 30 (archive + on-chain),LightGBM,0.6976870353567612,0.015048436448140943,4
+C day 30 (archive + on-chain),Logistic Regression,0.6899588642897072,0.03607414235577992,4
+C day 30 (archive + on-chain),Naive Bayes,0.6190564671119506,0.1057742902331358,4
+C day 30 (archive + on-chain),SVM,0.6935936625705954,0.027146912109301993,4
+C day 30 (archive + on-chain),TabPFN,0.7156941927912515,0.047943424417428694,4
+C day 30 (archive + on-chain),XGBoost,0.6891158669994351,0.01906630137850618,4
+"C launch (archive, on-chain start)",LightGBM,0.6792224489557902,0.03110326940532642,4
+"C launch (archive, on-chain start)",Logistic Regression,0.659513711052743,0.059387673249341716,4
+"C launch (archive, on-chain start)",Naive Bayes,0.6174640094750317,0.10521293830715583,4
+"C launch (archive, on-chain start)",SVM,0.6632093210715828,0.04716052105806539,4
+"C launch (archive, on-chain start)",TabPFN,0.6549285324830463,0.05538727898560115,4
+"C launch (archive, on-chain start)",XGBoost,0.6719551595526374,0.03848018714036558,4
+C on-chain d30 only,LightGBM,0.6240879744397851,0.01376113813938291,4
+C on-chain d30 only,Logistic Regression,0.580609475228433,0.027125325735004906,4
+C on-chain d30 only,Naive Bayes,0.5642059091235784,0.12849467554441285,4
+C on-chain d30 only,SVM,0.6133896012887633,0.0245517652233282,4
+C on-chain d30 only,TabPFN,0.6541859520447266,0.08719112072626257,4
+C on-chain d30 only,XGBoost,0.6222952870226895,0.022224034716432407,4
