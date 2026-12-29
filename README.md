@@ -1,7 +1,7 @@
 # RugAutopsy
 
 Code, data and results for the paper *RugAutopsy: Time-Consistent and
-Reproducible Classification of Rug Pulls from On-Chain Data and Web Archives*
+Reproducible Forensic Triage of Rug Pulls from On-Chain and Web-Archive Evidence*
 by Mohammad Pishdar, Fatemeh Shoaei, Mozafar Bag-Mohammadi and Bert Lagaisse
 (KU Leuven and Ilam University). Corresponding author: Mohammad Pishdar
 (mohammad.pishdar@kuleuven.be).
@@ -146,7 +146,7 @@ If you use the code or the data, please cite the paper and the dataset:
 
 ```bibtex
 @misc{pishdar2026rugautopsy,
-  title  = {{RugAutopsy}: Time-Consistent and Reproducible Classification of Rug Pulls from On-Chain Data and Web Archives},
+  title  = {{RugAutopsy}: Time-Consistent and Reproducible Forensic Triage of Rug Pulls from On-Chain and Web-Archive Evidence},
   author = {Pishdar, Mohammad and Shoaei, Fatemeh and Bag-Mohammadi, Mozafar and Lagaisse, Bert},
   year   = {2026},
   note   = {Under review}
