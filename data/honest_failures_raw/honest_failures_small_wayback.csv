@@ -1,0 +1,18 @@
+id,project,first_transfer,x_handle,website,handle_source,x_days,site_days,collected_at,alive_at_day_30_evidence
+hfs01,PIXL,20210413,pixlcoin,pixl.one,"pixl.one, archived 20210415",0,3,2026-12-29,archived explorer page without migration notice on 2021-07-25
+hfs02,CryptoUnity,20221201,CryptoUnityCUT,cryptounity.org,"link on archived homepage, https://web.archive.org/web/20221210/http://cryptounity.org/",2,50,2026-12-29,"EXCLUDED: successor contract created about 2022-12-23, 22 days after first transfer"
+hfs03,LA PESETA,20210701,lapeseta5,lapesetadigital.com,"lapesetadigital.com, archived 20211003",0,1,2026-12-29,archived explorer page without migration notice on 2022-09-22
+hfs04,CryoWeb,20210517,cryo_web,cryowebtoken.com,"cryowebtoken.com, archived 20210519",0,0,2026-12-29,successor contract created about 2021-06-22
+hfs05,Wolf Pups,20210626,wolfdencrypto,wolfiescrypto.com,"archived BscScan token page, https://web.archive.org/web/20211124/https://bscscan.com/token/0x46561c10bb934d7ed4f82936dc7ed5f39b02558e",0,0,2026-12-29,archived explorer page without migration notice on 2021-11-24
+hfs06,Fox Finance,20210316,foxfinancebsc,foxfinance.io,"foxfinance.io, archived 20210318",0,0,2026-12-29,archived explorer page without migration notice on 2022-05-07
+hfs07,Bamboo,20210124,PandaYield,pandayield.com,https://web.archive.org/web/20211207071915/https://medium.com/pandayield,0,0,2026-12-29,EXCLUDED: explorer page of 2021-02-10 already shows a migration notice
+hfs08,Polkadog,20210821,_polkadog,polkadog.io,"polkadog.io, archived 20210615",3,9,2026-12-29,successor contract created about 2021-10-05
+hfs09,Birb,20220525,birbdefi,birb.com,"birb.com, archived 20220523",4,86,2026-12-29,successor contract created about 2022-07-09
+hfs10,Jindo Inu,20210511,jindoinu2,jindoinu.info,"jindoinu.info, archived 20210512",0,0,2026-12-29,migration announced 2021-07-15
+hfs11,Shiba Fame,20210801,shibafame,shibafame.com,"shibafame.com, archived 20210801",0,1,2026-12-29,archived explorer page without migration notice on 2022-04-26
+hfs12,Sugarland,20220110,sugarlandcoin,sugarlandcoin.com,alphagrowth.io/sugarland/community,4,34,2026-12-29,archived explorer page without migration notice on 2022-02-11
+hfs14,A.I Genesis Official,20230416,aigenesisof,aigtoken.org,"aigtoken.org, archived 20240123",0,0,2026-12-29,archived explorer page without migration notice on 2023-05-20
+hfs15,Drone,20210312,drone_coin1,dronecoins.com,"link on archived homepage, https://web.archive.org/web/20211202/http://dronecoins.com/",0,10,2026-12-29,archived explorer page without migration notice on 2021-08-16
+hfs16,GANA,20180427,ganaproject,ganacoin.io,"ganacoin.io, archived 20180517",0,0,2026-12-29,token swap announced for 2020-03-26
+hfs17,VI,20200204,vid_app,vid.camera,"vid.camera, archived 20200305",2,39,2026-12-29,archived explorer page without migration notice on 2020-10-08
+hfs18,Bored Token,20221211,boredtokn,boredtoken.io,coinmarketcap.com/currencies/bored-token (same contract),0,1,2026-12-29,"EXCLUDED: shutdown announced 2022-12-19, 8 days after first transfer"

@@ -22,7 +22,7 @@ the file and carry the reason they are not used (column `Exclusion reason`, see 
 remaining 62 are small legitimate projects added for an external false-alarm check and never
 used for training. A separate file, `data/honest_failures.csv`, holds 27 Ethereum projects that
 ended without fraud (shutdowns, mergers, a migration, an acquisition, regulatory closures and a
-bankruptcy), each with the source of its announcement; they are a test-only set. A further file, `data/honest_failures_small.csv`, holds 18 small projects that ended without fraud, most of them on BNB Smart Chain, collected to repeat the check on less visible tokens; it is also test-only.
+bankruptcy), each with the source of its announcement; they are a test-only set. A further file, `data/honest_failures_small.csv`, holds 14 small projects that ended without fraud, most of them on BNB Smart Chain, collected to repeat the check on less visible tokens; it is also test-only.
 
 | Chain | Legitimate | Rug pull | Total |
 |---|---:|---:|---:|

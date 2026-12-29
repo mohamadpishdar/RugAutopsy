@@ -193,22 +193,24 @@ are the inputs of the collection steps and let anyone rebuild it:
 ## Small honest failures (December 2026)
 
 The honest failures above are all well-known Ethereum projects. To repeat the
-test on smaller and less visible tokens, we collected a second set of 18
-projects that shut down without fraud, 15 on BNB Smart Chain and 3 on Ethereum,
-with no venture backing and little press. Candidates came from project
-announcements, community channels and token trackers; two reviewers confirmed
-each one and removed any with fraud allegations or an ambiguous ending. Each
-contract was confirmed on its chain, and the same archive counts and day-30
-statistics were measured with the same scripts. All 18 lasted more than 30 days
-after their first transfer.
+test on smaller and less visible tokens, we collected a second set of 14
+projects that ended without fraud, 12 on BNB Smart Chain and 2 on Ethereum,
+with no venture backing and little press. All moved to a new contract. Two
+reviewers confirmed each one by consensus.
 
-Many of these projects later migrated to a new token, which can leave the
-original contract with a single holder or almost no transfers. For those rows
-the day-30 window falls before public distribution, and the paper reads them
-with that in mind. Of the 18, Real-TabPFN flags 10. The flagged projects are
-the ones whose day-30 contract is still pre-distribution or held by a single
-address, which on chain resembles an abandoned rug pull; the projects that
-reached a broad holder base are generally not flagged.
+An earlier version listed 18. Openfabric was removed because the same contract
+is a legitimate project in the main dataset. Bamboo, Bored Token and CryptoUnity
+were removed because we could not show that they were still in use 30 days after
+the first transfer, which the day-30 features require. The last three are kept
+in `honest_failures_raw/honest_failures_small_excluded.csv`.
+
+`honest_failures_raw/honest_failures_small_wayback.csv` lists the website and X
+handle queried, where the handle was found, both counts (successful captures
+only, as for the main dataset) and the evidence that the project was alive at
+day 30.
+
+Real-TabPFN flags 10 of the 14. Its probabilities come from the Prior Labs
+client, except for Drone, whose value was computed with the open weights.
 
 `honest_failures_small.csv` has the same 37 columns as `honest_failures.csv`
 and is read the same way by `scripts/eval_variants.py`, as a test set only.

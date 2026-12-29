@@ -57,7 +57,7 @@ collection notes do not record a point-in-time value, and for a rug pull
   (`x_launch`). If they come close to the full search-based model, that model
   mostly learns how visible a project is.
 - **Outside test sets.** 62 small legitimate projects, 27 honest failures and
-  a further 18 small honest failures (all projects that ended without fraud) are
+  a further 14 small honest failures (all projects that ended without fraud) are
   scored but never used for training.
   If a model had learned that obscure or inactive projects are rug pulls, it
   would flag these far more often than legitimate test projects.

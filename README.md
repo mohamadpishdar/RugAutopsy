@@ -35,23 +35,21 @@ training.
 **Honest failures.** We collected 27 Ethereum projects that ended without
 fraud and never used them for training. Real-TabPFN flags 5 of them (19%),
 close to its 18% false alarm rate on legitimate test projects and far below
-the rate at which it flags rug pulls. The model does not simply treat inactive
-projects as fraudulent.
+the rate at which it flags rug pulls. This holds for well-known projects only;
+see the next set.
 
 **Small honest failures.** The 27 projects above are all well known. We added
-a second set of 18 small projects, 15 on BNB Smart Chain and 3 on Ethereum,
-that shut down without fraud and drew little attention, each confirmed by two
-reviewers. Real-TabPFN flags 10 of them. The flagged projects share a trait
-that shows on chain: their day-30 contract is still pre-distribution, or a
-single address holds almost the whole supply, so it is hard to tell from an
-abandoned rug pull. The small failures that reached a broad holder base, such
-as Jindo Inu with more than 38,000 holders, are generally not flagged. The
-model keys on concentration and the absence of distribution, not on obscurity
-or small size.
+a second set of 14 small projects, 12 on BNB Smart Chain and 2 on Ethereum,
+that ended without fraud and drew little attention, each confirmed by two
+reviewers. Real-TabPFN flags 10 of them (71%, 95% CI 42% to 92%), no less often
+than rug pulls. The main reason is the web archive: in XGBoost, LightGBM and the
+SVM, which flag 8 each, archive counts taken from legitimate test projects lower
+the number to between 3.2 and 4.0 on average, while on-chain statistics taken
+from them do not lower it (`scripts/small_failures_check.py`). A high score for
+a project with little archive trace should be read with caution.
 
-**Small legitimate projects.** Of the 24 small projects that two reviewers
-found clean and that the model can score, it flags 3. Obscure projects are not
-penalized more than well-known ones.
+**Small legitimate projects.** Of the 24 small living projects that two reviewers
+found clean and that the model can score, it flags 3.
 
 **Search counts serve only as an upper reference.** The original collection
 measured web attention with date-restricted search counts: Google results for
@@ -94,6 +92,9 @@ python scripts/eval_variants.py data/TM-RugPull_v2.xlsx results/onchain_source.c
 # Same command on the small honest failures, scored as a test set only
 python scripts/eval_variants.py data/TM-RugPull_v2.xlsx results/onchain_source.csv \
     results_local data/honest_failures_small.csv
+
+# Small honest failures: swap test, and the AUC gain over the date with its interval
+python scripts/small_failures_check.py
 ```
 
 TabPFN can be run in two ways. With the Prior Labs API, set `TABPFN_TOKEN` in
@@ -129,7 +130,7 @@ together with the reason for their exclusion, and every edit is recorded in a
 change log. Because the legitimate projects are established tokens that were
 still alive at collection, the release also includes outside test sets: 62
 small legitimate projects reviewed by two people, 27 documented honest
-failures, and a further 18 small honest failures collected in December 2026.
+failures, and a further 14 small honest failures collected in December 2026.
 Details are in [data/README.md](data/README.md) and
 [docs/DATASHEET.md](docs/DATASHEET.md).
 
