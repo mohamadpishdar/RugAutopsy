@@ -200,9 +200,9 @@ reviewers confirmed each one by consensus.
 
 An earlier version listed 18. Openfabric was removed because the same contract
 is a legitimate project in the main dataset. Bamboo, Bored Token and CryptoUnity
-were removed because we could not show that they were still in use 30 days after
-the first transfer, which the day-30 features require. The last three are kept
-in `honest_failures_raw/honest_failures_small_excluded.csv`.
+were removed because we could not show that they had not yet been replaced or
+closed 30 days after the first transfer. The last three are kept in
+`honest_failures_raw/honest_failures_small_excluded.csv`.
 
 The `source` column links to the project's announcement where we found one, and
 otherwise to the token page on the block explorer, which carries the migration
@@ -210,11 +210,13 @@ notice. `event year` is given only where the year is known.
 
 `honest_failures_raw/honest_failures_small_wayback.csv` lists the website and X
 handle queried, where the handle was found, both counts (successful captures
-only, as for the main dataset) and the evidence that the project was alive at
-day 30.
+only, as for the main dataset) and the evidence that the project had not yet
+been replaced at day 30.
 
 Real-TabPFN flags 10 of the 14. Its probabilities come from the Prior Labs
-client, except for Drone, whose value was computed with the open weights.
+client, except for Drone, whose value was computed with the open weights. The
+swap test that the paper reports for Real-TabPFN on these 14 projects was also
+run with the open weights.
 
 `honest_failures_small.csv` has the same 37 columns as `honest_failures.csv`
 and is read the same way by `scripts/eval_variants.py`, as a test set only.
