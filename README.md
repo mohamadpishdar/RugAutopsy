@@ -45,7 +45,9 @@ reviewers. Real-TabPFN flags 10 of them (71%, 95% CI 42% to 92%), no less often
 than rug pulls. The main reason is the web archive: in XGBoost, LightGBM and the
 SVM, which flag 8 each, archive counts taken from legitimate test projects lower
 the number to between 3.2 and 4.0 on average, while on-chain statistics taken
-from them do not lower it (`scripts/small_failures_check.py`). A high score for
+from them do not lower it (`scripts/small_failures_check.py`). Real-TabPFN
+shows a similar pattern: 10 flagged, 3.5 with the archive counts replaced and
+8.1 with the on-chain statistics replaced. A high score for
 a project with little archive trace should be read with caution.
 
 **Small legitimate projects.** Of the 24 small living projects that two reviewers
